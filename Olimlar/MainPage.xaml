@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Olimlar.MainPage"
+             BackgroundColor="{StaticResource Background}">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="0">
+
+            <!-- Hero Section -->
+            <Grid HeightRequest="300">
+                <Image Source="hawking.jpg"
+                       Aspect="AspectFill"/>
+                <BoxView Color="Black" Opacity="0.4"/>
+
+                <VerticalStackLayout VerticalOptions="End" Spacing="2" Padding="10">
+                    <Label Text="Stephen Hawking"
+                           FontSize="25"
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalTextAlignment="Center"/>
+
+                    <Label Text="1942 - 2018"
+                           FontSize="20"
+                           TextColor="White"
+                           Opacity="0.9"
+                           HorizontalTextAlignment="Center"/>
+
+                    <Label Text="Nazariy Fizik • Kosmolog"
+                           FontSize="16"
+                           TextColor="{StaticResource Accent}"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- Main Content -->
+            <VerticalStackLayout Padding="20" Spacing="15">
+
+                <!-- Quick Stats -->
+                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="10" Margin="0,10">
+                    <Frame Grid.Column="0" Style="{StaticResource CardFrame}" Padding="15">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="📚" FontSize="30" HorizontalTextAlignment="Center"/>
+                            <Label Text="15+" FontSize="24" FontAttributes="Bold" 
+                                   HorizontalTextAlignment="Center" TextColor="{StaticResource Primary}"/>
+                            <Label Text="Kitoblar" FontSize="12" TextColor="{StaticResource TextSecondary}"
+                                   HorizontalTextAlignment="Center"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="1" Style="{StaticResource CardFrame}" Padding="15">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="🏆" FontSize="30" HorizontalTextAlignment="Center"/>
+                            <Label Text="12+" FontSize="24" FontAttributes="Bold" 
+                                   HorizontalTextAlignment="Center" TextColor="{StaticResource Primary}"/>
+                            <Label Text="Mukofotlar" FontSize="12" TextColor="{StaticResource TextSecondary}"
+                                   HorizontalTextAlignment="Center"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame Grid.Column="2" Style="{StaticResource CardFrame}" Padding="15">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="⭐" FontSize="30" HorizontalTextAlignment="Center"/>
+                            <Label Text="160" FontSize="24" FontAttributes="Bold" 
+                                   HorizontalTextAlignment="Center" TextColor="{StaticResource Primary}"/>
+                            <Label Text="IQ" FontSize="12" TextColor="{StaticResource TextSecondary}"
+                                   HorizontalTextAlignment="Center"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </Grid>
+
+                <!-- Biography Card -->
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="📖 Biografiya" 
+                               FontSize="22" 
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource Primary}"/>
+                        <BoxView HeightRequest="3" 
+                                 BackgroundColor="{StaticResource Accent}" 
+                                 WidthRequest="50"
+                                 HorizontalOptions="Start"
+                                 CornerRadius="2"/>
+                        <Label LineHeight="1.5" TextColor="{StaticResource TextPrimary}" FontSize="15">
+                            <Label.FormattedText>
+                                <FormattedString>
+                                    <Span Text="Stephen William Hawking " FontAttributes="Bold"/>
+                                    <Span Text="1942-yil 8-yanvarda Angliyaning Oksford shahrida tug'ilgan. U nazariy fizik va kosmolog sifatida butun dunyo bo'ylab mashhur bo'ldi.&#x0a;&#x0a;"/>
+                                    <Span Text="21 yoshida " FontAttributes="Bold"/>
+                                    <Span Text="Hawkingga amiotrofik lateral skleroz (ALS) kasalligi tashxisi qo'yildi va shifokorlar unga faqat 2 yil umr ko'rishini aytishdi. Biroq u 76 yoshgacha yashadi va fizika sohasida ajoyib kashfiyotlar qildi."/>
+                                </FormattedString>
+                            </Label.FormattedText>
+                        </Label>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Scientific Contributions -->
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="🔬 Ilmiy Hissalari" 
+                               FontSize="22" 
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource Primary}"/>
+                        <BoxView HeightRequest="3" 
+                                 BackgroundColor="{StaticResource Accent}" 
+                                 WidthRequest="50"
+                                 HorizontalOptions="Start"
+                                 CornerRadius="2"/>
+
+                        <Grid ColumnDefinitions="40,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto" RowSpacing="12"  >
+                            <Label Grid.Row="0" Grid.Column="0" Text="⚫" FontSize="20" VerticalOptions="Center"/>
+                            <Label Grid.Row="0" Grid.Column="1" Text="Qora tuynuklar nazariyasi" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+
+                            <Label Grid.Row="1" Grid.Column="0" Text="💫" FontSize="20" VerticalOptions="Center"/>
+                            <Label Grid.Row="1" Grid.Column="1" Text="Hawking nurlanishi kashfiyoti" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+
+                            <Label Grid.Row="2" Grid.Column="0" Text="🌌" FontSize="20" VerticalOptions="Center"/>
+                            <Label Grid.Row="2" Grid.Column="1" Text="Koinotning kelib chiqishi haqida tadqiqotlar" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+
+                            <Label Grid.Row="3" Grid.Column="0" Text="⏰" FontSize="20" VerticalOptions="Center"/>
+                            <Label Grid.Row="3" Grid.Column="1" Text="Vaqt va fazo nazariyasi" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+
+                            <Label Grid.Row="4" Grid.Column="0" Text="🔗" FontSize="20" VerticalOptions="Center"/>
+                            <Label Grid.Row="4" Grid.Column="1" Text="Kvant mexanikasi va tortishish kuchini birlashtirish" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+                        </Grid>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Famous Books -->
+                <Frame Style="{StaticResource CardFrame}">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="📚 Mashhur Kitoblari" 
+                               FontSize="22" 
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource Primary}"/>
+                        <BoxView HeightRequest="3" 
+                                 BackgroundColor="{StaticResource Accent}" 
+                                 WidthRequest="50"
+                                 HorizontalOptions="Start"
+                                 CornerRadius="2"/>
+
+                        <Frame BackgroundColor="#E8EAF6" CornerRadius="10" Padding="15" HasShadow="False">
+                            <Grid ColumnDefinitions="50,*" RowSpacing="5">
+                                <Label Grid.Column="0" Text="1988" FontAttributes="Bold" TextColor="{StaticResource Primary}" FontSize="14"/>
+                                <Label Grid.Column="1" Text="Vaqtning qisqa tarixi" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+                            </Grid>
+                        </Frame>
+
+                        <Frame BackgroundColor="#E8EAF6" CornerRadius="10" Padding="15" HasShadow="False">
+                            <Grid ColumnDefinitions="50,*" RowSpacing="5">
+                                <Label Grid.Column="0" Text="2001" FontAttributes="Bold" TextColor="{StaticResource Primary}" FontSize="14"/>
+                                <Label Grid.Column="1" Text="Koinot qisqacha tarixi" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+                            </Grid>
+                        </Frame>
+
+                        <Frame BackgroundColor="#E8EAF6" CornerRadius="10" Padding="15" HasShadow="False">
+                            <Grid ColumnDefinitions="50,*" RowSpacing="5">
+                                <Label Grid.Column="0" Text="2010" FontAttributes="Bold" TextColor="{StaticResource Primary}" FontSize="14"/>
+                                <Label Grid.Column="1" Text="Buyuk dizayn" FontSize="15" VerticalOptions="Center" TextColor="Black"/>
+                            </Grid>
+                        </Frame>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Quotes -->
+                <Frame Style="{StaticResource CardFrame}" BackgroundColor="#FFF9C4">
+                    <VerticalStackLayout Spacing="15">
+                        <Label Text="💬 Mashhur Gaplar" 
+                               FontSize="22" 
+                               FontAttributes="Bold"
+                               TextColor="{StaticResource Primary}"/>
+
+                        <Label Text="Qora tuynuklarga qarang, ular unchalik qora emas."
+                               FontSize="16"
+                               FontAttributes="Italic"
+                               TextColor="{StaticResource TextPrimary}"
+                               LineHeight="1.5"/>
+
+                            <Label Text="Tirik ekan, umid bor."
+                               FontSize="16"
+                               FontAttributes="Italic"
+                               TextColor="{StaticResource TextPrimary}"
+                               LineHeight="1.5"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Action Buttons -->
+                <Button Text="📅 Hayot Xronologiyasi"
+                        Style="{StaticResource PrimaryButton}"
+                        Clicked="OnTimelineClicked"
+                        Margin="0,10,0,0"/>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
